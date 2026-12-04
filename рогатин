@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Моє місто — Рогатин</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Моє рідне місто — Рогатин</h1>
+        <p>Місто з багатою історією та красивими краєвидами</p>
+    </header>
+
+    <main>
+        <h2>Про Рогатин</h2>
+        <p>
+            Рогатин — місто в Івано-Франківській області.
+            Воно має давню історію, цікаву архітектуру
+            та багато красивих місць.
+        </p>
+
+        <h2>Чим відоме місто?</h2>
+        <ul>
+            <li>Історичними пам'ятками</li>
+            <li>Церквою Святого Духа</li>
+            <li>Красивою природою</li>
+            <li>Багатою культурною спадщиною</li>
+        </ul>
+
+        <button onclick="showMessage()">Натисни тут</button>
+        <p id="message"></p>
+    </main>
+
+    <footer>
+        <p>© 2026 Мій сайт про Рогатин</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
